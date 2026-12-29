@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Build outputs
+frontend/dist/
+backend/target/
+
+# Local H2 dev database
+backend/data/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+*.env.local
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.iml
