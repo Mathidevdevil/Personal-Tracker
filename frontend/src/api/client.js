@@ -31,7 +31,7 @@ export async function apiRequest(path, options = {}) {
       headers,
     });
   } catch {
-    throw new Error('Cannot reach the Plan Tracker backend API. Please make sure the Spring Boot server is running on port 8081.');
+    throw new Error('Cannot reach the Plan Tracker backend API. Please try again in a few seconds (the free server may be waking up).');
   }
 
   if (response.status === 204) {
