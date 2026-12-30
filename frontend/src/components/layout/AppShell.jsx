@@ -27,6 +27,7 @@ const MOBILE_NAV_ITEMS = [
   { to: '/', label: 'Today', icon: CheckSquare, end: true },
   { to: '/planner', label: 'Planner', icon: CalendarDays },
   { to: '/habits', label: 'Habits', icon: Flame },
+  { to: '/goals', label: 'Goals', icon: Target },
   { to: '/dashboard', label: 'Stats', icon: BarChart3 },
 ];
 
@@ -51,6 +52,14 @@ export function AppShell() {
           <span>Plan Tracker</span>
         </div>
         <div className="mobile-header-actions">
+          <NavLink
+            to="/review"
+            className={({ isActive }) => `icon-btn${isActive ? ' active' : ''}`}
+            aria-label="Night review"
+            title="Night review"
+          >
+            <MoonStar size={18} />
+          </NavLink>
           <button
             type="button"
             className="icon-btn"
