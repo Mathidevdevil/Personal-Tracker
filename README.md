@@ -1,2 +1,2 @@
 # Personal-Tracker
-track your 
+track your daily 
